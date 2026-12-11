@@ -8,8 +8,8 @@ on:
       release_type:
         description: 'CurseForge release type'
         type: choice
-        options: [release, beta, alpha]
-        default: release
+        options: [beta, release, alpha]
+        default: beta
       publish:
         description: 'Upload to CurseForge and create GitHub Release (off = dry-run build only)'
         type: boolean
@@ -98,7 +98,7 @@ jobs:
           files: dist/TorchesRemastered-${{ matrix.loader }}-*.jar
           name: Torches Remastered ${{ needs.build.outputs.version }} (${{ matrix.name }} 1.21.1 & 26.1.2–26.3)
           version: ${{ needs.build.outputs.version }}-${{ matrix.loader }}
-          version-type: ${{ inputs.release_type || 'release' }}
+          version-type: ${{ inputs.release_type || 'beta' }}
           loaders: ${{ matrix.loader }}
           game-versions: |
             1.21.1
