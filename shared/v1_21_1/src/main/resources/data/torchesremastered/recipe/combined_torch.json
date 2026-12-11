@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "MDC",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "M": {
+      "item": "torchesremastered:mob_torch"
+    },
+    "C": {
+      "item": "torchesremastered:creature_torch"
+    }
+  },
+  "result": {
+    "id": "torchesremastered:combined_torch",
+    "count": 1
+  }
+}

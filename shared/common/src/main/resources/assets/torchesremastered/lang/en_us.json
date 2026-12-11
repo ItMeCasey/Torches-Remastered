@@ -1,0 +1,14 @@
+{
+  "block.torchesremastered.mob_torch": "Mob Torch",
+  "block.torchesremastered.wall_mob_torch": "Mob Torch",
+  "block.torchesremastered.creature_torch": "Creature Torch",
+  "block.torchesremastered.wall_creature_torch": "Creature Torch",
+  "block.torchesremastered.combined_torch": "Sanctuary Torch",
+  "block.torchesremastered.wall_combined_torch": "Sanctuary Torch",
+  "block.torchesremastered.tick_torch": "Chrono Torch",
+  "block.torchesremastered.wall_tick_torch": "Chrono Torch",
+  "item.torchesremastered.mob_torch": "Mob Torch",
+  "item.torchesremastered.creature_torch": "Creature Torch",
+  "item.torchesremastered.combined_torch": "Sanctuary Torch",
+  "item.torchesremastered.tick_torch": "Chrono Torch"
+}

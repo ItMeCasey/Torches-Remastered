@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "torchesremastered:block/tick_torch"
+    }
+  }
+}

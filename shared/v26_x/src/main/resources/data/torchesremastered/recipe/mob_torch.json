@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RBR",
+    "BTB",
+    "RBR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "B": "minecraft:blaze_powder",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "torchesremastered:mob_torch",
+    "count": 1
+  }
+}

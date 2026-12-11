@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CurseForge Page
+    url: https://www.curseforge.com/minecraft/mc-mods/torches-remastered
+    about: Check the CurseForge listing, changelog, and FAQ
+  - name: Wiki & Documentation
+    url: https://itmecasey.com/wiki/torchesremastered/
+    about: Read the Torches Remastered guide and configuration docs

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "torchesremastered",
+  "version": "${version}",
+  "name": "Torches Remastered",
+  "description": "Four colorized utility torches for spawn blocking (Mob, Creature, Sanctuary) and non-stacking tick acceleration (Chrono) with a modern Shift+Right-Click configuration GUI.",
+  "authors": [
+    "ItMeCasey"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.itmecasey.torchesremastered.fabric.TorchesFabric"
+    ],
+    "client": [
+      "com.itmecasey.torchesremastered.fabric.TorchesFabricClient"
+    ]
+  },
+  "mixins": [
+    "torchesremastered.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*"
+  }
+}

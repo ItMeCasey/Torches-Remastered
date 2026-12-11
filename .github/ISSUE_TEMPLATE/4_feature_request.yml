@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Torches Remastered
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the feature you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case
+      description: How would this help your world or server?

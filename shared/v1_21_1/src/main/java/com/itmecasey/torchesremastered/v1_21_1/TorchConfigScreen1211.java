@@ -1,0 +1,105 @@
+package com.itmecasey.torchesremastered.v1_21_1;
+
+import com.itmecasey.torchesremastered.client.TorchConfigScreenModel;
+import com.itmecasey.torchesremastered.client.TorchConfigUi;
+import com.itmecasey.torchesremastered.core.TorchSettings;
+import com.itmecasey.torchesremastered.core.TorchType;
+import com.itmecasey.torchesremastered.registry.TorchesRegistry;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.Font;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.ItemStack;
+
+/** Shift+Right-Click configuration screen for Minecraft 1.21.1 (layout lives in {@link TorchConfigUi}). */
+public final class TorchConfigScreen1211 extends Screen {
+    private final TorchConfigUi ui;
+    private EditBox filterInput;
+
+    public TorchConfigScreen1211(BlockPos pos, TorchType type, TorchSettings settings, boolean hasSignal) {
+        super(Component.literal(type.displayName()));
+        TorchConfigScreenModel model = new TorchConfigScreenModel(pos, type, settings, hasSignal);
+        this.ui = new TorchConfigUi(
+            model,
+            new ItemStack(TorchesRegistry.item(type)),
+            () -> Minecraft.getInstance().gameDirectory.toPath(),
+            () -> filterInput == null ? "" : filterInput.getValue(),
+            v -> {
+                if (filterInput != null) {
+                    filterInput.setValue(v);
+                }
+            },
+            this::onClose
+        );
+    }
+
+    @Override
+    protected void init() {
+        clearWidgets();
+        ui.layout(this.width, this.height);
+        if (ui.model().torchType().isSpawnBlocker()) {
+            filterInput = new EditBox(this.font, ui.inputX(), ui.inputY(), ui.inputW(), 12, Component.literal("entity"));
+            filterInput.setBordered(false);
+            filterInput.setMaxLength(128);
+            filterInput.setHint(Component.literal("minecraft:creeper"));
+            filterInput.setResponder(ui.model()::setFilterSearch);
+            addRenderableWidget(filterInput);
+        } else {
+            filterInput = null;
+        }
+    }
+
+    @Override
+    public boolean mouseClicked(double mouseX, double mouseY, int button) {
+        return ui.click(mouseX, mouseY, button) || super.mouseClicked(mouseX, mouseY, button);
+    }
+
+    @Override
+    public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
+        return ui.scroll(scrollY) || super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);
+    }
+
+    @Override
+    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        ui.render(new Paint(g, this.font), mouseX, mouseY);
+        if (filterInput != null) {
+            filterInput.setTextColor(ui.theme().text);
+            filterInput.render(g, mouseX, mouseY, partialTick);
+        }
+    }
+
+    @Override
+    public boolean isPauseScreen() {
+        return false;
+    }
+
+    private record Paint(GuiGraphics g, Font font) implements TorchConfigUi.Painter {
+        @Override
+        public void fill(int x1, int y1, int x2, int y2, int argb) {
+            g.fill(x1, y1, x2, y2, argb);
+        }
+
+        @Override
+        public void text(String s, int x, int y, int argb) {
+            g.drawString(font, s, x, y, argb, false);
+        }
+
+        @Override
+        public int textWidth(String s) {
+            return font.width(s);
+        }
+
+        @Override
+        public void item(ItemStack stack, int x, int y) {
+            g.renderItem(stack, x, y);
+        }
+
+        @Override
+        public void tooltip(String s, int mouseX, int mouseY) {
+            g.renderTooltip(font, Component.literal(s), mouseX, mouseY);
+        }
+    }
+}

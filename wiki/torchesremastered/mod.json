@@ -1,0 +1,39 @@
+{
+  "name": "Torches Remastered",
+  "tagline": "Four colorized utility torches for spawn blocking and non-stacking tick acceleration with a compact Shift+Right-Click GUI.",
+  "icon": "images/icon.png",
+  "home": "home",
+  "minecraft": "1.21.1, 26.1.2, 26.2, 26.3",
+  "loaders": "Fabric, NeoForge, Forge",
+  "license": "Torches Remastered is released under the MIT License.",
+  "links": [
+    {
+      "label": "CurseForge",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/torches-remastered"
+    },
+    {
+      "label": "Source",
+      "url": "https://github.com/ItMeCasey/Torches-Remastered"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/ItMeCasey/Torches-Remastered/issues"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Getting started",
+      "pages": [
+        { "slug": "home", "title": "Torches Remastered" },
+        { "slug": "torches", "title": "The 4 Torches" }
+      ]
+    },
+    {
+      "title": "Configuration",
+      "pages": [
+        { "slug": "gui", "title": "Shift + Right-Click GUI" },
+        { "slug": "config", "title": "Server Config (JSON)" }
+      ]
+    }
+  ]
+}

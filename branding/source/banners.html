@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #0f0e1a; color: #f4f2ff; font-family: "Segoe UI", system-ui, sans-serif; }
+    .shot { position: relative; overflow: hidden; display: none; background: linear-gradient(135deg, #0f0e1a 0%, #1a1830 100%); }
+    .shot:target { display: flex; }
+    .grid-bg {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(46, 196, 214, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(46, 196, 214, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    #banner { width: 800px; height: 150px; align-items: center; padding: 0 36px; gap: 24px; border-bottom: 2px solid #2e2a46; }
+    #social { width: 1280px; height: 640px; flex-direction: column; justify-content: center; align-items: center; gap: 28px; text-align: center; padding: 48px; }
+    #features { width: 1920px; height: 1080px; flex-direction: column; justify-content: center; padding: 72px 96px; gap: 36px; }
+    .header-div { width: 800px; height: 46px; align-items: center; padding: 0 20px; gap: 12px; border-left: 4px solid #2ec4d6; border-bottom: 1px solid #2e2a46; }
+    .icon-box { border-radius: 12px; border: 2px solid #3a3360; box-shadow: 0 8px 32px rgba(46, 196, 214, 0.18); image-rendering: pixelated; }
+    h1 { font-size: 38px; font-weight: 800; letter-spacing: 0.5px; background: linear-gradient(90deg, #b4f6ff, #2ec4d6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sub { color: #a9a4c8; font-size: 15px; margin-top: 4px; }
+    .pills { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+    .pill { padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #181626; border: 1px solid #2e2a46; color: #f4f2ff; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; z-index: 1; }
+    .card { background: #181626; border: 2px solid #2e2a46; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+    .card h2 { font-size: 26px; }
+    .card p { font-size: 18px; color: #a9a4c8; line-height: 1.5; }
+    .h-title { font-size: 20px; font-weight: 700; color: #f4f2ff; letter-spacing: 0.4px; }
+  </style>
+</head>
+<body>
+  <div id="banner" class="shot">
+    <div class="grid-bg"></div>
+    <img class="icon-box" src="../icon/icon_128.png" width="92" height="92" />
+    <div style="position:relative;z-index:1">
+      <h1>TORCHES REMASTERED</h1>
+      <div class="sub">Spawn-Blocking &amp; Non-Stacking Tick Acceleration with a Modern Shift + Right-Click GUI</div>
+      <div class="pills">
+        <span class="pill" style="border-color:#e03e3e">Mob Torch</span>
+        <span class="pill" style="border-color:#2ecc71">Creature Torch</span>
+        <span class="pill" style="border-color:#f1c40f">Sanctuary Torch</span>
+        <span class="pill" style="border-color:#2ec4d6">Chrono Torch (8x)</span>
+        <span class="pill">Fabric &bull; Forge &bull; NeoForge | 1.21.1 – 26.3</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="social" class="shot">
+    <div class="grid-bg"></div>
+    <img class="icon-box" src="../icon/icon_256.png" width="160" height="160" style="position:relative;z-index:1" />
+    <h1 style="font-size:64px;position:relative;z-index:1">TORCHES REMASTERED</h1>
+    <div class="sub" style="font-size:24px;max-width:860px;position:relative;z-index:1">
+      Four colorized utility torches for spawn blocking and non-stacking tick acceleration with a compact Dark/Medium/Light Shift+Right-Click GUI.
+    </div>
+  </div>
+
+  <div id="features" class="shot">
+    <div class="grid-bg"></div>
+    <h1 style="font-size:56px;position:relative;z-index:1">4 UTILITY TORCHES &bull; 1 MODERN GUI</h1>
+    <div class="cards">
+      <div class="card" style="border-color:#e03e3e">
+        <h2 style="color:#e03e3e">Mob Torch</h2>
+        <p>Blocks natural hostile mob spawns in 8&sup3;, 16&sup3;, 32&sup3;, or 64&sup3; cubes. Spawners &amp; eggs keep working.</p>
+      </div>
+      <div class="card" style="border-color:#2ecc71">
+        <h2 style="color:#2ecc71">Creature Torch</h2>
+        <p>Blocks natural passive/creature spawns in 8&sup3;, 16&sup3;, 32&sup3;, or 64&sup3; cubes with whitelist/blacklist filtering.</p>
+      </div>
+      <div class="card" style="border-color:#f1c40f">
+        <h2 style="color:#f1c40f">Sanctuary Torch</h2>
+        <p>Combined hostile + passive natural spawn blocker with per-torch entity filtering and redstone control.</p>
+      </div>
+      <div class="card" style="border-color:#2ec4d6">
+        <h2 style="color:#2ec4d6">Chrono Torch</h2>
+        <p>Accelerates BlockEntities &amp; random ticks in 3&sup3; or 9&sup3; up to 8x (16x config cap), without stacking.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="h_torches" class="shot header-div"><span class="h-title">THE 4 UTILITY TORCHES</span></div>
+  <div id="h_gui" class="shot header-div"><span class="h-title">SHIFT + RIGHT-CLICK GUI</span></div>
+  <div id="h_loaders" class="shot header-div"><span class="h-title">SUPPORTED LOADERS &amp; VERSIONS</span></div>
+</body>
+</html>

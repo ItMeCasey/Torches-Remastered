@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="torchesremastered"
+version="${version}"
+displayName="Torches Remastered"
+displayURL="https://itmecasey.com/wiki/torchesremastered/"
+authors="ItMeCasey"
+description='''Four colorized utility torches for spawn blocking (Mob, Creature, Sanctuary) and non-stacking tick acceleration (Chrono) with a modern Shift+Right-Click configuration GUI.'''

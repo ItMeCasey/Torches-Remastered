@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EWE",
+    "WTW",
+    "EWE"
+  ],
+  "key": {
+    "E": "minecraft:emerald",
+    "W": "minecraft:wheat_seeds",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "torchesremastered:creature_torch",
+    "count": 1
+  }
+}

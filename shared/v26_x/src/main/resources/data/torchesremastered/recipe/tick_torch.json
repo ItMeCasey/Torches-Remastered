@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "LTL",
+    "ALA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "C": "minecraft:clock",
+    "L": "minecraft:lapis_lazuli",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "torchesremastered:tick_torch",
+    "count": 1
+  }
+}
