@@ -16,7 +16,7 @@ on:
         default: false
 
 env:
-  CURSEFORGE_PROJECT: ''
+  CURSEFORGE_PROJECT: '1867737'
 
 permissions:
   contents: write

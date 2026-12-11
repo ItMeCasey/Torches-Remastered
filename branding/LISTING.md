@@ -2,7 +2,7 @@
 
 - **Name**: Torches Remastered
 - **Slug**: `torches-remastered`
-- **Project ID**: *(fill in after CurseForge project creation)*
+- **Project ID**: `1867737`
 - **Logo**: `branding/icon/icon_512.png`
 - **Class**: Mods
 - **Categories**: Utility & QOL, Technology, Magic, Farming
