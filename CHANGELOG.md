@@ -1,0 +1,6 @@
+# Changelog
+
+## 2026.12.1
+- Initial release of **Torches Remastered** for Fabric, Forge, and NeoForge (Minecraft `1.21.1`, `26.1.2`, `26.2`, `26.3`).
+- Added 4 colorized utility torches (standing + wall-mounted): **Mob Torch**, **Creature Torch**, **Sanctuary Torch**, and **Chrono Torch**.
+- Added compact **Shift + Right-Click** Dark / Medium / Light themed configuration GUI with bounds wireframe preview, redstone modes, entity whitelist/blacklist filtering, and non-stacking tick acceleration.
