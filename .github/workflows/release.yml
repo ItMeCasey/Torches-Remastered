@@ -69,7 +69,7 @@ jobs:
   publish-curseforge:
     name: Publish ${{ matrix.loader }} to CurseForge
     needs: build
-    if: (github.event_name == 'push' || inputs.publish) && env.CURSEFORGE_PROJECT != ''
+    if: github.event_name == 'push' || inputs.publish
     runs-on: ubuntu-latest
     strategy:
       max-parallel: 1
@@ -90,6 +90,7 @@ jobs:
           path: dist
 
       - name: Upload ${{ matrix.name }} JAR to CurseForge
+        if: env.CURSEFORGE_PROJECT != ''
         uses: Kir-Antipov/mc-publish@v3.3
         with:
           curseforge-id: ${{ env.CURSEFORGE_PROJECT }}
