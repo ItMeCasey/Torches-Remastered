@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.2
+
+- Fixed: on Minecraft 26.3, left click in the torch configuration screen stepped settings backwards and right click did nothing. Minecraft 26.3 numbers the mouse buttons 1 (left), 2 (middle) and 3 (right).
+
 ## 2026.12.1
 - Initial release of **Torches Remastered** for Fabric, Forge, and NeoForge (Minecraft `1.21.1`, `26.1.2`, `26.2`, `26.3`).
 - Added 4 colorized utility torches (standing + wall-mounted): **Mob Torch**, **Creature Torch**, **Sanctuary Torch**, and **Chrono Torch**.
