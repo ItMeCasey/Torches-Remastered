@@ -24,9 +24,9 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew :core:test
-      - name: Build combined JARs
-        run: ./gradlew buildCombinedJars
+      - name: Build release JARs
+        run: ./gradlew buildReleaseJars
       - uses: actions/upload-artifact@v4
         with:
           name: torches-remastered-jars
-          path: build/libs/*.jar
+          path: build/release/*.jar
