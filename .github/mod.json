@@ -1,0 +1,17 @@
+{
+  "id": "torchesremastered",
+  "name": "Torches Remastered",
+  "curseforge": {
+    "project_id": 1867737
+  },
+  "single": {
+    "java": [
+      25,
+      21
+    ],
+    "tasks": [
+      ":core:test",
+      "buildReleaseJars"
+    ]
+  }
+}
