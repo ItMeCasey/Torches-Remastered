@@ -1,5 +1,7 @@
 ![Torches Remastered Banner](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/653dU6QJ2Q) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/torchesremastered/)
+
 Four colorized utility torches for **Fabric, Forge, and NeoForge** (Minecraft **1.21.1 – 26.3**), featuring a compact **Shift + Right-Click** Dark/Medium/Light configuration GUI.
 
 ![The 4 Utility Torches](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_torches.png)
