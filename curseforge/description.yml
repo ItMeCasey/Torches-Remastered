@@ -1,0 +1,31 @@
+folder: Torches-Remastered
+name: Torches Remastered
+discord: https://discord.gg/653dU6QJ2Q
+summary: 'Four utility torches: keep mobs away, keep animals out, do both, or speed up everything nearby.'
+intro: Place one, then sneak and use it to set its area, its filters and how it reacts to redstone.
+sections:
+- header: features
+  title: Features
+  text: '- **Mob Torch:** stops hostile mobs from spawning, up to 64 blocks across.
+
+    - **Creature Torch:** stops passive mobs from spawning.
+
+    - **Sanctuary Torch:** both at once.
+
+    - **Chrono Torch:** speeds up crops and machines around it.
+
+    - **Area preview, entity filters and redstone modes** on every torch that needs them.'
+- header: compat
+  title: Compatibility
+  text: '- Machines and crops from other mods'
+faq:
+- - Do speed torches stack?
+  - No.
+- - Can I use it in my modpack?
+  - Yes.
+series: ItMeCasey
+related:
+- TechLights
+- SlabAnything
+- ThoroughChests
+wiki: https://itmecasey.com/wiki/torchesremastered/

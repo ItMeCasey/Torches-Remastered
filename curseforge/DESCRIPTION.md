@@ -1,24 +1,29 @@
-![Torches Remastered Banner](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/banner.png)
+![Torches Remastered](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/banner.png)
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/653dU6QJ2Q) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/torchesremastered/)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/653dU6QJ2Q) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/torchesremastered/) [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&logoColor=white)](https://github.com/ItMeCasey/Torches-Remastered)
 
-Four colorized utility torches for **Fabric, Forge, and NeoForge** (Minecraft **1.21.1 – 26.3**), featuring a compact **Shift + Right-Click** Dark/Medium/Light configuration GUI.
+**Four utility torches: keep mobs away, keep animals out, do both, or speed up everything nearby.**
 
-![The 4 Utility Torches](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_torches.png)
+Place one, then sneak and use it to set its area, its filters and how it reacts to redstone.
 
-- **Mob Torch** *(Crimson Red)* — Blocks natural hostile mob spawns in `8×8×8`, `16×16×16`, `32×32×32`, or `64×64×64` cubes.
-- **Creature Torch** *(Emerald Green)* — Blocks natural passive/creature spawns in `8×8×8`, `16×16×16`, `32×32×32`, or `64×64×64` cubes.
-- **Sanctuary Torch** *(Royal Gold)* — Combined Mob + Creature natural spawn blocker (`8×8×8` to `64×64×64`).
-- **Chrono Torch** *(Arcane Cyan)* — Non-stacking BlockEntity + random tick accelerator (`3×3×3` and `9×9×9`, up to `8×` default / `16×` config cap).
+![Features](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_features.png)
 
-![Shift + Right-Click GUI](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_gui.png)
+- **Mob Torch:** stops hostile mobs from spawning, up to 64 blocks across.
+- **Creature Torch:** stops passive mobs from spawning.
+- **Sanctuary Torch:** both at once.
+- **Chrono Torch:** speeds up crops and machines around it.
+- **Area preview, entity filters and redstone modes** on every torch that needs them.
 
-- Cycle **Dark**, **Medium**, and **Light** themes via the top-right theme button
-- Toggle **Power**, **In-World Bounds Preview**, **Area**, **Redstone Mode** (`Ignore`, `On signal`, `No signal`), and **Tick Speed** (`2x`–`8x`)
-- Configure **All except** / **Only listed** entity filters on spawn-blocking torches
+![Compatibility](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_compat.png)
 
-![Supported Loaders & Versions](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_loaders.png)
+- Machines and crops from other mods
 
-- **Loaders**: Fabric, Forge, NeoForge
-- **Minecraft Versions**: `1.21.1`, `26.1.2`, `26.2`, `26.3`
-- **Wiki**: https://itmecasey.com/wiki/torchesremastered/
+![FAQ](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_faq.png)
+
+**Do speed torches stack?** No.
+
+**Can I use it in my modpack?** Yes.
+
+![More ItMeCasey mods](https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/banners/h_more.png)
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/tech-lights"><img src="https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/thumbnail/thumbnail.png" alt="Tech Lights" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/slab-anything"><img src="https://raw.githubusercontent.com/ItMeCasey/SlabAnything/main/branding/thumbnail/thumbnail.png" alt="Slab Anything" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/thorough-chests"><img src="https://raw.githubusercontent.com/ItMeCasey/ThoroughChests/main/branding/thumbnail/thumbnail.png" alt="Thorough Chests" width="230"></a>
