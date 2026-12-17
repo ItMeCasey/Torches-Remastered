@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: No GitHub account? Report on Discord
+    url: https://discord.gg/653dU6QJ2Q
+    about: Post it in the mod's Discord channels instead.
   - name: CurseForge Page
     url: https://www.curseforge.com/minecraft/mc-mods/torches-remastered
     about: Check the CurseForge listing, changelog, and FAQ
