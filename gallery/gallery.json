@@ -1,0 +1,42 @@
+{
+  "curseforgeProject": "1867737",
+  "mediaPage": "https://authors.curseforge.com/#/projects/1867737/media",
+  "images": [
+    {
+      "file": "torches.png",
+      "title": "The four torches",
+      "description": "",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "wall_torches.png",
+      "title": "On the wall",
+      "description": "",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "mob_torch.png",
+      "title": "Mob Torch",
+      "description": "Stops hostile mobs from spawning naturally in a cube of up to 64 blocks a side.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "creature_torch.png",
+      "title": "Creature Torch",
+      "description": "Stops passive creatures from spawning naturally in a cube of up to 64 blocks a side.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "combined_torch.png",
+      "title": "Sanctuary Torch",
+      "description": "Stops both hostile mobs and passive creatures from spawning naturally.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "tick_torch.png",
+      "title": "Chrono Torch",
+      "description": "Speeds up block entities and random ticks around it, so machines work and crops grow faster.",
+      "uploaded": "2026-12-13"
+    }
+  ]
+}
