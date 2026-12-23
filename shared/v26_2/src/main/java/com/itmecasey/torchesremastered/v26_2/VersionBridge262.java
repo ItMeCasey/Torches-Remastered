@@ -113,7 +113,7 @@ public final class VersionBridge262 implements VersionBridge {
 
     @Override
     public Screen createTorchConfigScreen(BlockPos pos, TorchType type, TorchSettings settings, boolean hasSignal) {
-        return new TorchConfigScreen262(pos, type, settings, hasSignal);
+        return ClientScreens262.torchConfig(pos, type, settings, hasSignal);
     }
 
     @Override

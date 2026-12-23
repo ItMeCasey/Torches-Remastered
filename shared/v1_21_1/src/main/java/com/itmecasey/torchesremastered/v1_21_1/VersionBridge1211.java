@@ -114,7 +114,7 @@ public final class VersionBridge1211 implements VersionBridge {
 
     @Override
     public Screen createTorchConfigScreen(BlockPos pos, TorchType type, TorchSettings settings, boolean hasSignal) {
-        return new TorchConfigScreen1211(pos, type, settings, hasSignal);
+        return ClientScreens1211.torchConfig(pos, type, settings, hasSignal);
     }
 
     @Override

@@ -56,13 +56,17 @@ public final class ForgeHooks {
         blocks.register(modBusGroup);
         items.register(modBusGroup);
         blockEntities.register(modBusGroup);
-        BuildCreativeModeTabContentsEvent.BUS.addListener(ForgeHooks::onBuildCreativeTab);
+        BuildCreativeModeTabContentsEvent.BUS.addListener(CreativeTab::build);
     }
 
-    private static void onBuildCreativeTab(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
-            for (TorchType type : TorchType.values()) {
-                event.accept(TorchesRegistry.item(type));
+    // Kept off ForgeHooks: it is an event subscriber class, and Forge's strict checks reject any method there
+    // that takes an event without @SubscribeEvent.
+    private static final class CreativeTab {
+        static void build(BuildCreativeModeTabContentsEvent event) {
+            if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+                for (TorchType type : TorchType.values()) {
+                    event.accept(TorchesRegistry.item(type));
+                }
             }
         }
     }
