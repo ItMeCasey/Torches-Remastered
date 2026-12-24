@@ -7,7 +7,6 @@ import com.itmecasey.torchesremastered.core.TorchType;
 import com.itmecasey.torchesremastered.network.TorchesPayloads;
 import com.itmecasey.torchesremastered.platform.VersionBridge;
 import com.itmecasey.torchesremastered.registry.TorchesRegistry;
-import com.itmecasey.torchesremastered.version.VersionBootstrap;
 import com.itmecasey.torchesremastered.world.TorchWorldTracker;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.Identifier;
@@ -121,13 +120,16 @@ public final class ForgeHooks {
 
     @Mod.EventBusSubscriber(modid = TorchesConstants.MOD_ID, value = Dist.CLIENT)
     public static final class ClientEvents {
+        // One of these two fires every frame. Setting a custom renderer here would replace the game's own block outline.
         @SubscribeEvent
         public static boolean onRenderHighlight(RenderHighlightEvent.Block event) {
-            event.setCustomRenderer((source, stack, translucent, state) -> {
-                if (!translucent) {
-                    VersionBootstrap.renderBounds(stack, event.getCamera());
-                }
-            });
+            ForgeOutlines.render(event.getCamera());
+            return false;
+        }
+
+        @SubscribeEvent
+        public static boolean onRenderHighlight(RenderHighlightEvent.Entity event) {
+            ForgeOutlines.render(event.getCamera());
             return false;
         }
 
