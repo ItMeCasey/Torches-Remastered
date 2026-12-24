@@ -34,6 +34,7 @@ import net.minecraftforge.network.SimpleChannel;
 import net.minecraftforge.registries.DeferredRegister;
 import com.mojang.blaze3d.vertex.PoseStack;
 import org.joml.Matrix4f;
+import org.joml.Quaternionf;
 
 public final class ForgeHooks {
     private static SimpleChannel channel;
@@ -127,16 +128,8 @@ public final class ForgeHooks {
         @SubscribeEvent
         public static void onRenderLevel(RenderLevelStageEvent event) {
             if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {
-                Object raw = event.getPoseStack();
-                PoseStack ps;
-                if (raw instanceof PoseStack stack) {
-                    ps = stack;
-                } else if (raw instanceof Matrix4f mat) {
-                    ps = new PoseStack();
-                    ps.mulPose(mat);
-                } else {
-                    ps = new PoseStack();
-                }
+                PoseStack ps = new PoseStack();
+                ps.mulPose(new Matrix4f().rotation(event.getCamera().rotation().conjugate(new Quaternionf())));
                 VersionBootstrap.renderBounds(ps, event.getCamera());
             }
         }
