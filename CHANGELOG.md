@@ -4,7 +4,9 @@
 
 - Fixed: on NeoForge and Fabric 1.21.1, 26.1.2, 26.2 and 26.3, a dedicated server crashed while loading the mod.
 - Fixed: on Fabric, the mod logged a mixin configuration error at startup.
+- Fixed: on Forge 1.21.1, the light level overlay was drawn in the wrong place when you looked around.
 - Replaced calls that Minecraft 26.3 and the Fabric API have deprecated.
+- Forge 26.2 servers need Forge 65.1.10 or newer; Forge 65.1.7 itself crashes on a dedicated server.
 
 ## 2026.12.3
 
