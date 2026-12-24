@@ -74,24 +74,19 @@ public final class ForgeHooks {
     public static void registerCommon() {
         channel = ChannelBuilder.named(Identifier.fromNamespaceAndPath(TorchesConstants.MOD_ID, "main"))
             .networkProtocolVersion(1)
-            .simpleChannel();
-
-        channel.messageBuilder(TorchesPayloads.OpenConfigPayload.class, 0)
-            .encoder((p, buf) -> TorchesPayloads.OpenConfigPayload.CODEC.encode(buf, p))
-            .decoder(buf -> TorchesPayloads.OpenConfigPayload.CODEC.decode(buf))
-            .consumerMainThread((p, ctx) -> TorchesPayloads.handleOpenConfigClient(p))
-            .add();
-
-        channel.messageBuilder(TorchesPayloads.UpdateConfigPayload.class, 1)
-            .encoder((p, buf) -> TorchesPayloads.UpdateConfigPayload.CODEC.encode(buf, p))
-            .decoder(buf -> TorchesPayloads.UpdateConfigPayload.CODEC.decode(buf))
-            .consumerMainThread((p, ctx) -> {
+            .simpleChannel()
+            .play()
+            .clientbound()
+            .addMain(TorchesPayloads.OpenConfigPayload.class, TorchesPayloads.OpenConfigPayload.CODEC.cast(),
+                (p, ctx) -> TorchesPayloads.handleOpenConfigClient(p))
+            .serverbound()
+            .addMain(TorchesPayloads.UpdateConfigPayload.class, TorchesPayloads.UpdateConfigPayload.CODEC.cast(), (p, ctx) -> {
                 ServerPlayer sp = ctx.getSender();
                 if (sp != null) {
                     TorchesPayloads.handleUpdateConfigServer(sp, p);
                 }
             })
-            .add();
+            .build();
     }
 
     public static void registerClient(FMLJavaModLoadingContext context) {
