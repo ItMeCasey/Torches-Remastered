@@ -12,7 +12,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.minecraft.client.renderer.RenderType;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
-import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
@@ -56,10 +55,10 @@ public final class FabricHooks {
         BlockEntityType<UtilityTorchBlockEntity> beType = Registry.register(
             BuiltInRegistries.BLOCK_ENTITY_TYPE,
             ResourceLocation.fromNamespaceAndPath(TorchesConstants.MOD_ID, "utility_torch"),
-            FabricBlockEntityTypeBuilder.create(
+            BlockEntityType.Builder.of(
                 VersionBridge.Holder.get()::createTorchBlockEntityFromState,
                 validBlocks.toArray(Block[]::new)
-            ).build()
+            ).build(null)
         );
         TorchesRegistry.registerBlockEntityType(() -> beType);
 

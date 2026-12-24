@@ -23,13 +23,22 @@ public final class TorchesPayloads {
 
     private TorchesPayloads() {}
 
+    /** Same bytes as FriendlyByteBuf.writeEnum, which is deprecated from 26.3 on. */
+    private static void writeEnum(FriendlyByteBuf buf, Enum<?> value) {
+        buf.writeVarInt(value.ordinal());
+    }
+
+    private static <T extends Enum<T>> T readEnum(FriendlyByteBuf buf, Class<T> type) {
+        return type.getEnumConstants()[buf.readVarInt()];
+    }
+
     public static void writeSettings(FriendlyByteBuf buf, TorchSettings s) {
         buf.writeBoolean(s.isEnabled());
         buf.writeVarInt(s.getCubeSize());
         buf.writeVarInt(s.getTickMultiplier());
-        buf.writeEnum(s.getRedstoneMode());
+        writeEnum(buf, s.getRedstoneMode());
         buf.writeBoolean(s.isShowBoundsPreview());
-        buf.writeEnum(s.getFilterMode());
+        writeEnum(buf, s.getFilterMode());
         List<String> filter = s.getEntityFilter();
         buf.writeVarInt(filter.size());
         for (String entry : filter) {
@@ -42,9 +51,9 @@ public final class TorchesPayloads {
         s.setEnabled(buf.readBoolean());
         s.setCubeSize(type, buf.readVarInt());
         s.setTickMultiplier(buf.readVarInt(), TorchesConfig.get().clampedMaxTickMultiplier());
-        s.setRedstoneMode(buf.readEnum(RedstoneMode.class));
+        s.setRedstoneMode(readEnum(buf, RedstoneMode.class));
         s.setShowBoundsPreview(buf.readBoolean());
-        s.setFilterMode(buf.readEnum(FilterMode.class));
+        s.setFilterMode(readEnum(buf, FilterMode.class));
         int count = Math.min(256, buf.readVarInt());
         List<String> list = new ArrayList<>(count);
         for (int i = 0; i < count; i++) {
@@ -67,13 +76,13 @@ public final class TorchesPayloads {
         public static final StreamCodec<FriendlyByteBuf, OpenConfigPayload> CODEC = StreamCodec.of(
             (buf, p) -> {
                 buf.writeBlockPos(p.pos());
-                buf.writeEnum(p.torchType());
+                writeEnum(buf, p.torchType());
                 writeSettings(buf, p.settings());
                 buf.writeBoolean(p.hasSignal());
             },
             buf -> {
                 BlockPos pos = buf.readBlockPos();
-                TorchType type = buf.readEnum(TorchType.class);
+                TorchType type = readEnum(buf, TorchType.class);
                 TorchSettings settings = readSettings(buf, type);
                 boolean hasSignal = buf.readBoolean();
                 return new OpenConfigPayload(pos, type, settings, hasSignal);
@@ -98,12 +107,12 @@ public final class TorchesPayloads {
         public static final StreamCodec<FriendlyByteBuf, UpdateConfigPayload> CODEC = StreamCodec.of(
             (buf, p) -> {
                 buf.writeBlockPos(p.pos());
-                buf.writeEnum(p.torchType());
+                writeEnum(buf, p.torchType());
                 writeSettings(buf, p.settings());
             },
             buf -> {
                 BlockPos pos = buf.readBlockPos();
-                TorchType type = buf.readEnum(TorchType.class);
+                TorchType type = readEnum(buf, TorchType.class);
                 TorchSettings settings = readSettings(buf, type);
                 return new UpdateConfigPayload(pos, type, settings);
             }

@@ -4,6 +4,7 @@
 
 - Fixed: on NeoForge and Fabric 1.21.1, 26.1.2, 26.2 and 26.3, a dedicated server crashed while loading the mod.
 - Fixed: on Fabric, the mod logged a mixin configuration error at startup.
+- Replaced calls that Minecraft 26.3 and the Fabric API have deprecated.
 
 ## 2026.12.3
 
