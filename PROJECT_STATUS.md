@@ -1,7 +1,7 @@
 # Project Status
 <!-- status-format: 1 -->
 Updated: 2026-12-23
-Summary: The dedicated server crash is fixed in source for NeoForge and Fabric (2026.12.4), not yet released.
+Summary: 2026.12.4 fixes the NeoForge and Fabric dedicated server crash and the Forge drawing bugs; its release is being published.
 Spend: none
 
 ## Released
@@ -21,5 +21,6 @@ Spend: none
 - [x] Release Forge 2026.12.3 (CurseForge Release, GitHub Latest) (w:2)
 
 ## NeoForge and Fabric 2026.12.4 server startup
-- [~] Dedicated server crash fixed; every changed build starts the development server (w:3)
+- [x] Dedicated server crash fixed; all 12 builds start the development server and a client joins on Forge 26.3 (w:3)
+- [x] Block outline kept on Forge 26.x and the area preview placed right on Forge 1.21.1; the clients start and load a world, the drawing itself was not looked at (w:2)
 - [ ] Release 2026.12.4, waiting for Casey's OK (w:2)
